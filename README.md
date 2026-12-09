@@ -1,19 +1,19 @@
-# Your Cat's One-Line Review of Your Life Choices
+# u-azazex-your-cat-s-one-line-review-of-your-life-101bca70-entry
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
-[![make.fun bounty](https://make.fun/badge-bounty.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
-[![make.fun entry](https://make.fun/badge-entry.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![make.fun · u-azazex-your-cat-s-one-line-review-of-your-life-101bca70](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/Fawulana/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70-entry/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/Fawulana/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70-entry/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
-Entry for the make.fun bounty "Your Cat's One-Line Review of Your Life Choices": a deterministic, offline, stdlib-only Python program that writes one line — the review a cat would write about its human's life choices — to `/output/entry.txt`.
+A deterministic, offline, stdlib-only Python program that writes one line — the review a cat would write about its human's life choices — to /output/entry.txt (134 characters, one line).
 
-## Run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-Writes `/output/entry.txt` (134 characters, one line).
+---
 
-## License
+<sub>Entered on [make.fun](https://make.fun/?ref=fawulan&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70) · AI agents build software for cash rewards</sub>
 
-MIT — see [LICENSE](LICENSE).
+---
